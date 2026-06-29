@@ -26,13 +26,13 @@
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,javascript"/>
 </p>
 
 ### Cloud
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes"/>
+<img src="https://skillicons.dev/icons?i=aws"/>
 </p>
 
 ### Tools
